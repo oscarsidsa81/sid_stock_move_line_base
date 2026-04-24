@@ -4,7 +4,7 @@
   "version": "15.0.1.0.0",
   "author": "oscarsidsa81",
   "category": "Inventory/Inventory",
-  "depends": ["stock", "mail", "oct_so_line_info" ,"sid_stock_base"],
+  "depends": ["stock", "mail", "oct_so_line_info"],
   "data": [],
   "license": "LGPL-3",
   "installable": True,
